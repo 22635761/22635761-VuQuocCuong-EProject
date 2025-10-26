@@ -111,4 +111,3 @@ jobs:
         run: |
           docker build -f ./order/Dockerfile -t vqc141/order-service:latest ./order
           docker push vqc141/order-service:latest
-
